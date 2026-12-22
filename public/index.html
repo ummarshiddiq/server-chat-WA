@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grup Chat Ummar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-container">
+
+    <header>
+        <div class="avatar">G</div>
+        <div>
+            <h3>Grup Chat</h3>
+            <p id="online-count">Menghubungkan...</p>
+        </div>
+    </header>
+
+    <div class="members">
+        <h4>Anggota Online</h4>
+        <ul id="online-users"></ul>
+    </div>
+
+    <main id="messages">
+        <div class="welcome">
+            Selamat datang di Grup Chat!
+        </div>
+    </main>
+
+    <form id="chat-form">
+        <input
+            type="text"
+            id="message-input"
+            placeholder="Ketik pesan..."
+            autocomplete="off"
+            required
+        >
+        <button type="submit">➤</button>
+    </form>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

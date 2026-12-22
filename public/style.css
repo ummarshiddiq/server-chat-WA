@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Times New Roman, sans-serif;
+    background: #d9e4e8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.chat-container {
+    width: 100%;
+    max-width: 500px;
+    height: 90vh;
+    background: #efeae2;
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+header {
+    background: #075e54;
+    color: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+header h3, header p {
+    margin: 4px;
+}
+
+header p {
+    font-size: 12px;
+}
+
+.avatar {
+    background: #25d366;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+}
+
+.members {
+    background: white;
+    padding: 8px 15px;
+    font-size: 13px;
+}
+
+.members h4 {
+    margin: 5px 0;
+}
+
+#online-users {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-left: 15px;
+}
+
+#messages {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #efeae2;
+}
+
+.message {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 85%;
+    align-self: flex-start;
+    overflow-wrap: anywhere;
+}
+
+.message.mine {
+    background: #d9fdd3;
+    align-self: flex-end;
+}
+
+.message strong {
+    color: #075e54;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.message small {
+    display: block;
+    text-align: right;
+    color: gray;
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+.system {
+    text-align: center;
+    font-size: 12px;
+    color: #555;
+    background: #fff3cd;
+    padding: 7px;
+    border-radius: 8px;
+    align-self: center;
+}
+
+#chat-form {
+    display: flex;
+    padding: 10px;
+    background: #f0f0f0;
+    gap: 8px;
+}
+
+#message-input {
+    flex: 1;
+    padding: 13px;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+}
+
+button {
+    background: #075e54;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.welcome {
+    text-align: center;
+    color: #555;
+    font-size: 13px;
+}
